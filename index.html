@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="favicon-logo.ico">
+  <title>LinkUP - Контакты</title>
+  <style>
+    :root {
+      --brand: 236,72,153;
+      --bg: 15,23,42;
+      --card: 30,41,59;
+      --fg: 248,250,252;
+      --muted: 148,163,184;
+      --shadow: 15,23,42;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      color: rgb(var(--fg));
+      background:
+        radial-gradient(60vmax 60vmax at 80% 20%, rgba(var(--brand), .12) 0%, rgba(var(--brand), 0) 60%),
+        radial-gradient(50vmax 50vmax at 10% 90%, rgba(99,102,241,.12) 0%, rgba(99,102,241,0) 60%),
+        rgb(var(--bg));
+      display: flex;             /* центрирование */
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 16px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 680px;
+      margin: auto;
+      backdrop-filter: saturate(140%) blur(8px);
+      background: linear-gradient(180deg, rgba(var(--card), .86), rgba(var(--card), .92));
+      border: 1px solid rgba(148,163,184,.18);
+      border-radius: 24px;
+      box-shadow: 0 20px 70px -20px rgba(var(--shadow), .35);
+      padding: clamp(18px, 3.5vw, 32px);
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      overflow: hidden;
+      flex: 0 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 2px rgba(255,255,255,.25);
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .info h1 {
+      font-size: 1.5rem;
+      margin-bottom: 4px;
+    }
+
+    .info p {
+      color: rgb(var(--muted));
+      font-size: 0.95rem;
+    }
+
+    .links {
+      display: grid;
+      gap: 12px;
+    }
+
+    .link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 18px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 14px;
+      text-decoration: none;
+      color: inherit;
+      font-weight: 500;
+      transition: all 0.25s ease;
+    }
+
+    .link:hover {
+      background: rgba(255,255,255,0.08);
+      transform: translateY(-2px);
+    }
+
+    .icon {
+      width: 24px;
+      height: 24px;
+      flex: 0 0 auto;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="profile">
+      <div class="avatar" aria-hidden="true">
+        <img src="logo.png" alt="Логотип">
+      </div>
+      <div class="info">
+        <h1>LinkUP</h1>
+        <p>Комплекс безопасности и комфорта</p>
+      </div>
+    </div>
+    <div class="links">
+      <a class="link" href="https://www.instagram.com/linkup.kz/" target="_blank">
+        <svg class="icon" fill="currentColor" viewBox="0 0 24 24"><path d="M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm10 2c1.654 0 3 1.346 3 3v10c0 1.654-1.346 3-3 3H7c-1.654 0-3-1.346-3-3V7c0-1.654 1.346-3 3-3h10zm-5 3a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm4.5-.75a1.25 1.25 0 100 2.5 1.25 1.25 0 000-2.5z"/></svg>
+        Instagram
+      </a>
+      <a class="link" href="wa.me/message/JFT2ADQZN6H3F1" target="_blank">
+        <svg class="icon" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.77 11.77 0 0012 0C5.373 0 0 5.373 0 12c0 2.111.55 4.177 1.59 6.01L0 24l6.175-1.56A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12 0-3.186-1.24-6.184-3.48-8.52zM12 22a9.935 9.935 0 01-5.07-1.37l-.36-.22-3.66.92.98-3.56-.24-.37A9.936 9.936 0 012 12C2 6.486 6.486 2 12 2c2.667 0 5.18 1.042 7.07 2.93S22 9.333 22 12c0 5.514-4.486 10-10 10zm5.2-7.84c-.28-.14-1.65-.81-1.91-.9-.26-.1-.45-.14-.64.14-.19.27-.73.9-.9 1.08-.17.19-.34.21-.62.07-.28-.14-1.18-.44-2.25-1.41-.83-.74-1.39-1.65-1.55-1.93-.16-.27-.02-.42.12-.56.13-.13.28-.34.42-.51.14-.17.19-.28.28-.47.09-.19.05-.35-.02-.49-.07-.14-.64-1.54-.88-2.11-.23-.55-.47-.48-.64-.49h-.55c-.19 0-.49.07-.75.35s-.98.95-.98 2.31.99 2.68 1.13 2.87c.14.19 1.94 2.96 4.7 4.15.66.28 1.17.45 1.57.58.66.21 1.27.18 1.75.11.53-.08 1.65-.67 1.89-1.31.23-.64.23-1.19.16-1.31-.07-.12-.25-.19-.53-.33z"/></svg>
+        WhatsApp
+      </a>
+      <a class="link" href="https://linkup.kz/" target="_blank">
+        <svg class="icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>
+        Веб-сайт
+      </a>
+      <a class="link" href="https://go.2gis.com/q6BPA" target="_blank">
+        <svg class="icon" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.14 2 5 5.14 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.86-3.14-7-7-7zm0 9.5a2.5 2.5 0 112.5-2.5 2.5 2.5 0 01-2.5 2.5z"/></svg>
+        2ГИС
+      </a>
+    </div>
+  </div>
+</body>
+</html>
